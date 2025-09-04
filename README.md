@@ -1,2 +1,2 @@
-# HelloGitL2
-a python sample code 
+# HelloGitL2 
+This is a simple Hello World Python project. 
